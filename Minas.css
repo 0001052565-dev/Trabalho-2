@@ -1,0 +1,56 @@
+/* Minas.css */
+
+/* Estilização geral para o corpo */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Imagens dentro de sections */
+section img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto; /* centraliza e dá espaçamento */
+    border-radius: 8px; /* bordas arredondadas (opcional) */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* sombra suave */
+}
+
+/* Títulos das seções */
+section h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+/* Subtítulo dentro do <h2> (correção do uso indevido de h3 dentro de h2 no HTML) */
+section h3 {
+    color: #4a8cee;
+    margin-top: 10px;
+}
+
+/* Listas */
+ul, ol {
+    padding-left: 40px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 10px;
+    background-color: #ddd;
+    color: #555;
+    font-size: 0.9em;
+}
